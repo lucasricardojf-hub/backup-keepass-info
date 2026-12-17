@@ -1,3 +1,5 @@
+---
+---
 # Política de privacidade
 
 Backup KeePass é uma configuração pessoal que usa o rclone para enviar uma cópia do banco criptografado do KeePassXC ao Google Drive da conta autorizada pelo usuário.
